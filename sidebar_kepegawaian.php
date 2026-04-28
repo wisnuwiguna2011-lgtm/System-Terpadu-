@@ -73,12 +73,13 @@ function isActive($pages) {
         <a href="kehadiran_kepegawaian.php" class="<?= isActive('kehadiran_kepegawaian.php') ?>">Kehadiran / Izin</a>
     </div>
 
-    <a class="toggle-btn <?= isActive(['reminder_kgb.php','reminder_pangkat.php','notifikasi_promosi.php']) ?>">
+    <a class="toggle-btn <?= isActive(['reminder_kgb.php','reminder_pangkat.php','notifikasi_promosi.php','proses_pangkat.php']) ?>">
         <i class="bi bi-clock-history"></i> Kenaikan Otomatis
     </a>
     <div class="submenu">
         <a href="reminder_kgb.php" class="<?= isActive('reminder_kgb.php') ?>">Reminder KGB</a>
         <a href="reminder_pangkat.php" class="<?= isActive('reminder_pangkat.php') ?>">Reminder Pangkat</a>
+        <a href="proses_pangkat.php" class="<?= isActive('proses_pangkat.php') ?>">Proses Kenaikan Pangkat</a>
         <a href="notifikasi_promosi.php" class="<?= isActive('notifikasi_promosi.php') ?>">Notifikasi Promosi</a>
     </div>
 

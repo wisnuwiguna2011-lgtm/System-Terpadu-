@@ -125,12 +125,9 @@ foreach($pegawaiList as $p){
         <td><?= $p['tgl_pangkat_next'] ?? '-' ?></td>
         <td><?= $p['status_text'] ?? '-' ?></td>
         <td>
-            <?php if(!empty($p['status_text']) && 
-                (str_contains($p['status_text'],'Segera') || str_contains($p['status_text'],'Sudah'))): ?>
-                <a href="proses_pangkat.php?id=<?= $p['id'] ?>" class="btn btn-sm btn-primary">Proses Pangkat</a>
-            <?php else: ?>
-                -
-            <?php endif; ?>
+            <a href="proses_pangkat.php?id=<?= $p['id'] ?>" class="btn btn-sm btn-primary">
+                <i class="bi bi-arrow-up-circle"></i> Proses
+            </a>
         </td>
     </tr>
     <?php endforeach; ?>
